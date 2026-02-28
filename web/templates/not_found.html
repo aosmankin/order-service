@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+<head>
+    <title>Заказ не найден</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .order-info {
+            background: white;
+            border: 1px solid #ddd;
+            padding: 15px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+        h1, h2 {
+            color: #333;
+        }
+        .label {
+            color: #666;
+            font-weight: bold;
+        }
+        .btn-home {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            font-size: 14px;
+            background: #333;
+            color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .btn-home:hover {
+            background: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Заказ не найден</h1>
+
+    <div class="order-info">
+        <h2>Ошибка</h2>
+        <p><span class="label">Идентификатор:</span> {{.OrderUID}}</p>
+        <p>Заказ с указанным идентификатором не существует.</p>
+        <a href="/" class="btn-home">На главную</a>
+    </div>
+</body>
+</html>
